@@ -1,54 +1,54 @@
 Package: cbsots
-Version: 2.2.0
-Depends: R (>= 3.5.0), regts
-Imports: cbsodataR (>= 0.2.5), data.table, openxlsx (>= 4.2.2), shiny, shinyjqui (>= 0.4.0), htmlwidgets,
-           jsonlite, shinyalert, stringdist, utils, stringr, stats, shinybusy, shinyjs
+Version: 2.2.1
+Depends: R (>= 4.1.0), regts
+Imports: cbsodataR (>= 0.2.5), data.table, openxlsx (>= 4.2.2), shiny, shinyjqui (>= 0.4.0), htmlwidgets, jsonlite,
+            shinyalert, stringdist, utils, stringr, stats, shinybusy, shinyjs
 Suggests: testthat, knitr, rmarkdown
 License: GPL-3
-Built: R 4.6.0; ; 2026-05-01 08:05:57 UTC; windows
-File: cbsots_2.2.0.zip
+Built: R 4.6.0; ; 2026-12-15 15:38:34 UTC; windows
+File: cbsots_2.2.1.zip
 
 Package: dynmdl
-Version: 1.9.1
+Version: 1.9.2
 Depends: R (>= 3.5.0), regts, methods
-Imports: Rcpp, nleqslv, Matrix, compiler, R6, geigen, gsubfn, tools, stringi, umfpackr, numDeriv,
-           openxlsx, tictoc, readr
+Imports: Rcpp, nleqslv, Matrix, compiler, R6, geigen, gsubfn, tools, stringi, umfpackr, numDeriv, openxlsx, tictoc,
+            readr
 LinkingTo: Rcpp, BH, Rcereal
 Suggests: testthat, knitr, rmarkdown, caret
 License: GPL (>= 2)
 Archs: x64
-Built: R 4.6.0; x86_64-w64-mingw32; 2026-05-01 08:05:58 UTC; windows
-File: dynmdl_1.9.1.zip
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-12-15 16:44:00 UTC; windows
+File: dynmdl_1.9.2.zip
 
 Package: isismdl
-Version: 2.5.1
+Version: 2.6.0
 Depends: R (>= 4.1.0), regts
 Imports: R6, readr, methods, tools, utils, dplyr, rlang, igraph, nleqslv, tibble, tidyr, stringr, glue
-Suggests: testthat, knitr, R.rsp, rmarkdown
+Suggests: testthat, knitr, R.rsp, rmarkdown, mockery
 License: GPL-3
 Archs: x64
-Built: R 4.6.0; x86_64-w64-mingw32; 2026-06-16 08:15:25 UTC; windows
-File: isismdl_2.5.1.zip
+Built: R 4.6.0; x86_64-w64-mingw32; 2026-12-15 15:38:52 UTC; windows
+File: isismdl_2.6.0.zip
 
 Package: regts
-Version: 2.3.1
-Depends: R (>= 4.1.0)
-Imports: Rcpp, data.table, readxl (>= 1.2.0), cellranger, tibble, openxlsx (>= 4.2.5), stringr,
-           tidyselect, rlang, testthat, tidyr, dplyr, matrixStats
+Version: 2.4.0
+Depends: R (>= 4.4)
+Imports: Rcpp, data.table, readxl (>= 1.2.0), cellranger, tibble, openxlsx (>= 4.2.5), stringr, tidyselect, rlang,
+            testthat, tidyr, dplyr, matrixStats
 LinkingTo: Rcpp
 Suggests: knitr, rmarkdown, zoo, xts, timeSeries, tseries, tempdisagg, labelled, lubridate
 License: GPL-3
 Archs: x64
-Built: R 4.6.0; x86_64-w64-mingw32; 2026-06-16 08:14:09 UTC; windows
-File: regts_2.3.1.zip
+Built: R 4.6.0; x86_64-w64-mingw32; 2026-12-15 15:37:39 UTC; windows
+File: regts_2.4.0.zip
 
 Package: umfpackr
-Version: 0.9.0
+Version: 0.9.1
 Depends: methods, Matrix
 Imports: Rcpp
 LinkingTo: Rcpp
 Suggests: testthat, nleqslv, stringr, knitr
 License: GPL-3
 Archs: x64
-Built: R 4.6.0; x86_64-w64-mingw32; 2026-06-15 20:10:51 UTC; windows
-File: umfpackr_0.9.0.zip
+Built: R 4.6.0; x86_64-w64-mingw32; 2026-12-15 15:39:37 UTC; windows
+File: umfpackr_0.9.1.zip

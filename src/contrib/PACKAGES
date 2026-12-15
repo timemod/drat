@@ -1,50 +1,50 @@
 Package: cbsots
-Version: 2.2.0
-Depends: R (>= 3.5.0), regts
-Imports: cbsodataR (>= 0.2.5), data.table, openxlsx (>= 4.2.2), shiny, shinyjqui (>= 0.4.0), htmlwidgets,
-           jsonlite, shinyalert, stringdist, utils, stringr, stats, shinybusy, shinyjs
+Version: 2.2.1
+Depends: R (>= 4.1.0), regts
+Imports: cbsodataR (>= 0.2.5), data.table, openxlsx (>= 4.2.2), shiny, shinyjqui (>= 0.4.0), htmlwidgets, jsonlite,
+            shinyalert, stringdist, utils, stringr, stats, shinybusy, shinyjs
 Suggests: testthat, knitr, rmarkdown
 License: GPL-3
-MD5sum: bfc4c8c7b2110ee5e62ea675900c5973
+MD5sum: 3d5e2051d80d67e66bde2f236978cc8e
 NeedsCompilation: no
 
 Package: dynmdl
-Version: 1.9.1
+Version: 1.9.2
 Depends: R (>= 3.5.0), regts, methods
-Imports: Rcpp, nleqslv, Matrix, compiler, R6, geigen, gsubfn, tools, stringi, umfpackr, numDeriv,
-           openxlsx, tictoc, readr
+Imports: Rcpp, nleqslv, Matrix, compiler, R6, geigen, gsubfn, tools, stringi, umfpackr, numDeriv, openxlsx, tictoc,
+            readr
 LinkingTo: Rcpp, BH, Rcereal
 Suggests: testthat, knitr, rmarkdown, caret
 License: GPL (>= 2)
-MD5sum: ac084d1c13f3c2b86d329071b258100f
+MD5sum: 7e35c4b9fcb3eddc6e15d3129c2f74b1
 NeedsCompilation: yes
 
 Package: isismdl
-Version: 2.5.1
+Version: 2.6.0
 Depends: R (>= 4.1.0), regts
 Imports: R6, readr, methods, tools, utils, dplyr, rlang, igraph, nleqslv, tibble, tidyr, stringr, glue
-Suggests: testthat, knitr, R.rsp, rmarkdown
+Suggests: testthat, knitr, R.rsp, rmarkdown, mockery
 License: GPL-3
-MD5sum: 74d4cbcff34c005a318ea54fc913543b
+MD5sum: 7fcb680454d8379e293a5c37cfebf35f
 NeedsCompilation: yes
 
 Package: regts
-Version: 2.3.1
-Depends: R (>= 4.1.0)
-Imports: Rcpp, data.table, readxl (>= 1.2.0), cellranger, tibble, openxlsx (>= 4.2.5), stringr,
-           tidyselect, rlang, testthat, tidyr, dplyr, matrixStats
+Version: 2.4.0
+Depends: R (>= 4.4)
+Imports: Rcpp, data.table, readxl (>= 1.2.0), cellranger, tibble, openxlsx (>= 4.2.5), stringr, tidyselect, rlang,
+            testthat, tidyr, dplyr, matrixStats
 LinkingTo: Rcpp
 Suggests: knitr, rmarkdown, zoo, xts, timeSeries, tseries, tempdisagg, labelled, lubridate
 License: GPL-3
-MD5sum: e156708fbd3f8ff5c4fd5d0fd6a09fc3
+MD5sum: cf09428f57e80491b047edcc548ff831
 NeedsCompilation: yes
 
 Package: umfpackr
-Version: 0.9.0
+Version: 0.9.1
 Depends: methods, Matrix
 Imports: Rcpp
 LinkingTo: Rcpp
 Suggests: testthat, nleqslv, stringr, knitr
 License: GPL-3
-MD5sum: 4e34979fb977c2dd60b0c78ab3b3b0e6
+MD5sum: 17a022b9ecb1cffe207ef2087ca54a47
 NeedsCompilation: yes
